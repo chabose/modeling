@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/check_knowhow.py\"",
+            "timeout": 30,
+            "statusMessage": "modeling の知見の記録を確認中"
+          }
+        ]
+      }
+    ]
+  }
+}

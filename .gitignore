@@ -1,0 +1,13 @@
+# 公開リポジトリ。許可したものだけを載せる (案件フォルダや新しいファイルは自動で外れる)
+/*
+!/.gitignore
+!/README.md
+!/PLAYBOOK.md
+!/CLAUDE.md
+!/lib/
+!/.claude/
+/.claude/*
+!/.claude/settings.json
+!/.claude/hooks/
+__pycache__/
+.DS_Store
