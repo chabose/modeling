@@ -32,6 +32,10 @@
 公開しているのは汎用の知見と共通の道具だけ。案件（`projects/` など）は `.gitignore` で外してある。
 `PLAYBOOK.md` の案件名やそのスクリプトへの参照は、手元にだけあるもの。
 
+## ライセンス
+
+MIT License（[LICENSE](LICENSE)）。
+
 ## 実行
 
 ```bash
